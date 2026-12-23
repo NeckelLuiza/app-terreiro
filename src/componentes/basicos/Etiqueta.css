@@ -1,0 +1,7 @@
+.etiqueta { display: inline-block; padding: 2px 9px; border-radius: 99px; font-size: 12.5px; font-weight: 500; white-space: nowrap; background: var(--mar-claro); color: var(--texto-suave); }
+.etiqueta-azul { color: var(--mar-texto); }
+.etiqueta-boa { color: var(--bom); background: color-mix(in srgb, var(--bom) 15%, transparent); }
+.etiqueta-ruim { color: var(--ruim); background: color-mix(in srgb, var(--ruim) 13%, transparent); }
+.etiqueta-alerta { color: var(--alerta); background: color-mix(in srgb, var(--alerta) 16%, transparent); }
+.area-do-filho .etiqueta { font-size: 14.5px; white-space: normal; }
+.bolinha { display: inline-block; flex: none; width: 9px; height: 9px; border-radius: 50%; }

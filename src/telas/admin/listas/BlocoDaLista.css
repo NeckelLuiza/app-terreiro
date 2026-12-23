@@ -1,0 +1,5 @@
+.item-da-lista { display: flex; align-items: center; gap: 10px; padding: 8px 0; border-bottom: 1px dashed var(--linha); }
+.item-da-lista small { display: block; font-size: 13px; color: var(--mata-texto); }
+.item-separado .item-da-lista-nome { color: var(--texto-suave); text-decoration: line-through; }
+.novo-item-da-lista { margin-top: 12px; }
+.entrada.novo-item-quantidade { width: 96px; }

@@ -1,0 +1,28 @@
+.estrutura { display: grid; grid-template-columns: 236px minmax(0, 1fr); min-height: 100vh; }
+.conteudo { width: 100%; max-width: 1140px; padding: 24px clamp(16px, 3vw, 40px) 40px; zoom: var(--tamanho-da-letra, 1); }
+
+.menu-lateral { position: sticky; top: 0; display: flex; flex-direction: column; gap: 16px; height: 100vh; padding: 22px 14px; overflow: auto; background: linear-gradient(180deg, var(--mar-escuro), #134a73); color: #e3f1fa; }
+.menu-lateral-casa { padding: 0 8px; font: 600 18px/1.2 Lora, serif; }
+.menu-lateral small { display: block; margin-top: 4px; font: 500 12px Inter, sans-serif; color: #a8d3ee; }
+.menu-lateral-grupo { display: block; padding: 14px 12px 4px; font-size: 12px; font-weight: 600; color: #a8d3ee; }
+.menu-lateral a { display: flex; align-items: center; gap: 10px; min-height: 42px; padding: 9px 12px; border-radius: 12px; color: #d8ecf8; font-size: 15px; font-weight: 500; text-decoration: none; }
+.menu-lateral a:hover { background: #ffffff14; }
+.menu-lateral a[aria-current] { background: #fff; color: var(--mar-escuro); }
+.menu-lateral .menu-lateral-rodape { margin-top: auto; padding: 0 8px; }
+
+.barra-de-baixo { display: none; }
+.faixa { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 0 0 12px; padding: 10px 14px; border: 1px solid var(--linha); border-radius: 14px; background: color-mix(in srgb, var(--mar) 16%, var(--cartao)); font-size: 14px; }
+
+.faixa .cresce { flex: 1 1 180px; }
+
+@media (max-width: 860px) {
+  .estrutura { display: block; }
+  .menu-lateral { display: none; }
+  .conteudo { padding: 0 0 96px; }
+  .faixa { margin: 12px; }
+  .barra-de-baixo { position: fixed; inset: auto 0 0; z-index: 20; display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; padding: 6px 6px calc(6px + env(safe-area-inset-bottom)); border-top: 1px solid var(--linha); background: var(--cartao); }
+  .barra-de-baixo a { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; min-height: 54px; padding: 4px 2px; border-radius: 14px; color: var(--texto-suave); font-size: 11.5px; line-height: 1.15; text-align: center; text-decoration: none; }
+  .barra-de-baixo a[aria-current] { background: var(--mar-claro); color: var(--mar-texto); font-weight: 600; }
+  .area-do-filho .barra-de-baixo a { min-height: 62px; font-size: 13.5px; }
+  .area-do-filho .barra-de-baixo svg { width: 25px; height: 25px; }
+}

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Terreiro Ogum e Iemanjá</title>
+    <meta name="description" content="Agenda, homenagens e listas da casa" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="theme-color" content="#1c6aa3" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Terreiro" />
+    <link rel="icon" href="./icones/icone-192.png" />
+    <link rel="apple-touch-icon" href="./icones/apple-touch-icon.png" />
+    <script>
+      // No iPhone, sem manifesto, "Adicionar à Tela de Início" guarda o endereço atual com o código da pessoa.
+      if (!/iphone|ipad|ipod/i.test(navigator.userAgent) && !(navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1))
+        document.head.insertAdjacentHTML('beforeend', '<link rel="manifest" href="./manifest.webmanifest">');
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

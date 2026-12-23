@@ -1,0 +1,23 @@
+.botao {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 44px; padding: 0 16px; border: 1px solid transparent; border-radius: 12px;
+  font-weight: 600; text-decoration: none; white-space: nowrap; cursor: pointer;
+}
+.botao:disabled { opacity: .6; cursor: default; }
+.botao-pequeno { min-height: 36px; padding: 0 12px; font-size: 14px; }
+.botao-largo { width: 100%; }
+
+.botao-principal { background: var(--mata); color: #fff; }
+.botao-azul { background: var(--mar-escuro); color: #fff; }
+.botao-neutro { background: var(--cartao); color: var(--texto); border-color: var(--linha); }
+.botao-claro { background: #fff; color: var(--mar-escuro); }
+.botao-perigo { background: var(--cartao); color: var(--ruim); border-color: var(--linha); }
+.botao-perigo-cheio { background: #b3261e; color: #fff; }
+.botao-feito { background: #1d7a4c; color: #fff; }
+
+.botao-simbolo { min-width: 40px; min-height: 40px; border: 0; border-radius: 10px; background: transparent; color: var(--texto-suave); font-size: 17px; cursor: pointer; }
+.botao-simbolo:hover { background: var(--mar-claro); color: var(--texto); }
+.botao-simbolo:disabled { opacity: .35; cursor: default; }
+
+.area-do-filho .botao { min-height: 50px; white-space: normal; }
+.area-do-filho .botao-pequeno { min-height: 46px; font-size: 15.5px; }

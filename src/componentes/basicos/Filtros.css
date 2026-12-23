@@ -1,0 +1,3 @@
+.filtros { display: flex; flex-wrap: wrap; gap: 8px; }
+.filtros button { min-height: 38px; padding: 0 14px; border: 1px solid var(--linha); border-radius: 99px; background: var(--cartao); font-size: 14px; font-weight: 500; cursor: pointer; }
+.filtros button[aria-pressed='true'] { background: var(--mar-escuro); border-color: var(--mar-escuro); color: #fff; }

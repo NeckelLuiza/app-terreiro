@@ -1,0 +1,16 @@
+.campos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 14px; }
+.campos label { display: flex; flex-direction: column; justify-content: flex-end; gap: 5px; font-size: 13.5px; font-weight: 600; color: var(--texto-suave); }
+.campos .campo-largo { grid-column: 1 / -1; }
+.campos input, .campos select, .campos textarea, .entrada {
+  width: 100%; min-height: 46px; padding: 8px 12px; border: 1px solid var(--linha); border-radius: 12px;
+  background: var(--fundo); color: var(--texto); font-size: 16px; font-weight: 400;
+}
+.campos textarea { min-height: 84px; resize: vertical; }
+.entrada { width: auto; min-width: 0; }
+.entrada.cresce { flex: 1 1 200px; }
+.pilha > .entrada.cresce { flex: none; width: 100%; }
+.formulario-botoes { margin-top: 18px; }
+.empurra-para-esquerda { margin-right: auto; }
+.caixa-de-marcar { flex: none; width: 24px; height: 24px; accent-color: var(--mata); }
+.area-do-filho .caixa-de-marcar { width: 28px; height: 28px; }
+@media (max-width: 520px) { .campos { grid-template-columns: 1fr; } }

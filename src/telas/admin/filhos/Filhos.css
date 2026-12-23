@@ -1,0 +1,2 @@
+.iniciais-do-filho { display: grid; place-items: center; flex: none; width: 40px; height: 40px; border-radius: 12px; background: var(--mar-claro); color: var(--mar-texto); font: 600 15px Lora, serif; }
+.etiquetas-do-filho { gap: 6px; margin-top: 3px; }
