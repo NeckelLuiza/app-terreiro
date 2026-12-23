@@ -1,0 +1,8 @@
+# Dados pessoais dos filhos de santo: NUNCA vão para o GitHub
+*.csv
+esboço/
+
+node_modules/
+supabase/.temp/
+supabase/.branches/
+.env*
