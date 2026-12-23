@@ -1,0 +1,23 @@
+/* Cores da casa. Mude aqui para mudar no app inteiro. Primeiro valor: tema claro; segundo: tema escuro. */
+:root {
+  color-scheme: light dark;
+
+  --fundo: light-dark(#edf6fb, #0a1520);
+  --cartao: light-dark(#ffffff, #122130);
+  --linha: light-dark(#d6e7f1, #21384a);
+  --texto: light-dark(#12212c, #e6f0f6);
+  --texto-suave: light-dark(#53707f, #9db6c6);
+
+  --mar: #2f8fcf;
+  --mar-escuro: #1c6aa3;
+  --mar-texto: light-dark(#1c6aa3, #8fd0f2);
+  --mar-claro: light-dark(#e1f1fa, #173045);
+  --mata: #23774a;
+  --mata-texto: light-dark(#23744a, #7fd3a3);
+  --lilas: #7b4bc4;
+  --terra: #c2410c;
+
+  --bom: light-dark(#1d7a4c, #6fd39e);
+  --ruim: light-dark(#b3261e, #ff8a80);
+  --alerta: light-dark(#a8670f, #f0b35b);
+}

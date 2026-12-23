@@ -1,0 +1,2 @@
+.item-para-levar { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding: 12px 0; border-bottom: 1px dashed var(--linha); font-size: 17px; cursor: pointer; }
+.item-para-levar:last-child { border-bottom: 0; }

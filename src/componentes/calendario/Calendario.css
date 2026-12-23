@@ -1,0 +1,14 @@
+.calendario .seletor-de-periodo { display: flex; margin-bottom: 12px; }
+.calendario .seletor-de-periodo b { font-size: 18px; }
+.calendario .seletor-de-periodo button { width: 44px; height: 44px; border: 1.5px solid var(--mar-texto); color: var(--mar-texto); }
+.calendario-dias { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; }
+.calendario-dias > span { text-align: center; font-size: 12.5px; font-weight: 600; color: var(--texto-suave); }
+.calendario-dias button { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; min-height: 50px; padding: 4px 0; border: 0; border-radius: 12px; background: var(--mar-claro); font-weight: 500; cursor: pointer; }
+.calendario-dias button.calendario-hoje { box-shadow: inset 0 0 0 2px var(--mata); }
+.calendario-dias button[aria-pressed='true'] { background: var(--mar-escuro); color: #fff; }
+.calendario-bolinhas { display: flex; gap: 3px; height: 7px; }
+.calendario-bolinhas i { width: 6px; height: 6px; border-radius: 50%; }
+.calendario-dias button[aria-pressed='true'] .calendario-bolinhas i { background: #fff !important; }
+.calendario-legenda { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 12px; font-size: 13.5px; color: var(--texto-suave); }
+.calendario-legenda span { display: inline-flex; align-items: center; gap: 6px; }
+.calendario-legenda .bolinha { flex: none; }

@@ -1,0 +1,2 @@
+.botoes-do-evento { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.botoes-do-evento .botao { flex: 1 1 150px; font-size: 17px; }

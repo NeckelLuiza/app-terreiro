@@ -1,0 +1,2 @@
+.aviso { position: fixed; bottom: 96px; left: 50%; z-index: 60; transform: translateX(-50%); max-width: 90vw; padding: 10px 16px; border-radius: 12px; background: var(--texto); color: var(--fundo); font-size: 15px; opacity: 0; pointer-events: none; transition: opacity .2s; }
+.aviso-visivel { opacity: 1; }

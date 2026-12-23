@@ -1,0 +1,3 @@
+.quanto-levo { display: inline-flex; flex: none; align-items: center; gap: 2px; border: 1px solid var(--linha); border-radius: 12px; }
+.quanto-levo b { min-width: 26px; text-align: center; font-size: 18px; font-variant-numeric: tabular-nums; }
+.quanto-levo .botao-simbolo { min-width: 46px; min-height: 46px; color: var(--texto); font-size: 24px; }

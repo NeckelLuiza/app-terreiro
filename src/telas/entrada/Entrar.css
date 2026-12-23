@@ -1,0 +1,4 @@
+.entrada-no-app { max-width: 640px; margin: auto; padding-bottom: 40px; zoom: var(--tamanho-da-letra, 1); }
+.entrar-aviso { border-color: var(--ruim); color: var(--ruim); font-weight: 600; }
+.entrada.entrar-codigo { width: 100%; min-height: 62px; font-size: 26px; letter-spacing: .12em; text-align: center; text-transform: uppercase; }
+.entrar-codigo::placeholder { opacity: .35; }

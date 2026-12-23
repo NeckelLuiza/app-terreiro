@@ -1,0 +1,4 @@
+.itens-categoria { font-size: 20px; color: var(--mar-texto); }
+.item-de-homenagem { padding: 10px 0; border-bottom: 1px dashed var(--linha); }
+.item-de-homenagem:last-child { border-bottom: 0; }
+.item-de-homenagem-pessoas { gap: 6px; }
