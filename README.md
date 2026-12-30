@@ -20,6 +20,12 @@ Para usar o banco de verdade, copie `.env.example` para `.env.local` e preencha.
 | `npm run dev` | abre o app para desenvolver |
 | `npm run build` | confere os tipos e gera a versão final em `dist/` |
 | `npm run preview` | abre a versão final gerada |
+| `npm run db:iniciar` / `db:parar` | liga e desliga o Supabase local (precisa do Docker) |
+| `npm run db:resetar` | recria o banco local com as migrações e os dados de teste |
+| `npm run db:migracao nome` | cria uma migração nova para mudar o banco |
+| `npm run db:enviar` | aplica as migrações no projeto do supabase.com ligado |
+
+Mais detalhes do banco em [`supabase/README.md`](supabase/README.md).
 
 ## Onde fica cada coisa
 
@@ -45,7 +51,7 @@ src/
   estilos/            cores, fontes, campos e classes gerais
   App.tsx             endereço de cada tela
 public/               ícones, manifesto e o que faz o app abrir sem internet
-supabase/             banco de dados (back)
+supabase/             banco de dados (back): migrações, configuração local e dados de teste
 docs/back.md          o que o front espera do back
 ```
 

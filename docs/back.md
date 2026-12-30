@@ -7,7 +7,7 @@ só esse arquivo do front muda.
 
 ## Como está hoje
 
-`supabase/banco.sql` guarda tudo na tabela `docs (col, id, data jsonb)`, com a segurança em RLS.
+As migrações em `supabase/migrations/` guardam tudo na tabela `docs (col, id, data jsonb)`, com a segurança em RLS.
 
 | No front | `col` no banco | Filho lê | Filho grava |
 |---|---|---|---|
@@ -35,10 +35,12 @@ O banco lê de dentro do `data` só estes campos, que não podem mudar de nome s
 
 ## Pendências
 
-- [ ] **Configuração inicial com nomes antigos.** O `insert` no fim de `banco.sql` usa `sacerdote`, `valor`, `venc`,
-  `inicio` e `dias`. O front agora lê `dirigente`, `mensalidade`, `diaVencimento`, `cobrarDesde` e `diasSumido`.
-  Sem a troca, o app abre com os valores padrão e a cobrança começa sempre no mês atual, até alguém salvar os Ajustes.
-- [ ] **Projeto no Supabase** (plano Free, região São Paulo): rodar `banco.sql` no SQL Editor.
+- [x] **Configuração inicial com nomes antigos.** A configuração inicial (`supabase/migrations/…_estrutura_inicial.sql`) agora grava `dirigente`,
+  `mensalidade`, `diaVencimento`, `cobrarDesde` e `diasSumido`. Um banco criado com a versão antiga tem esses campos
+  renomeados ao rodar essa migração.
+- [x] **Migrações e Supabase local:** o banco agora é versionado em `supabase/migrations/`, com Supabase local
+  e dados de teste. Veja [`supabase/README.md`](../supabase/README.md).
+- [ ] **Projeto no Supabase** (plano Free, região São Paulo): ligar com `npx supabase link` e rodar `npm run db:enviar`.
 - [ ] **Entrada dos filhos:** ligar *Anonymous sign-ins* em Authentication → Sign In / Providers e aumentar o limite de
   entradas anônimas em Rate Limits (ex.: 300 por hora). O padrão trava quando muita gente entra pela internet do terreiro.
 - [ ] **Administração:** criar o usuário em Authentication → Users e rodar
