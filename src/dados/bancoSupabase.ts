@@ -2,7 +2,7 @@ import { createClient } from '@supabase/supabase-js';
 import type { Banco, Registro } from './banco';
 import type { Usuario } from './tipos';
 
-/** Nome de cada coleção no front → valor da coluna "col" na tabela docs (supabase/banco.sql). */
+/** Nome de cada coleção no front → valor da coluna "col" na tabela docs (supabase/migrations/). */
 const NOME_NO_BANCO: Record<Registro['colecao'], string> = {
   configuracao: 'config',
   filhos: 'filhos',

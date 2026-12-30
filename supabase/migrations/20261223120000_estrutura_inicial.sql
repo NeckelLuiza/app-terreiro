@@ -1,5 +1,6 @@
--- Terreiro — banco de dados do app (Supabase)
--- Cole tudo no SQL Editor do Supabase e clique em Run. Pode rodar de novo sem perder dados.
+-- Terreiro — estrutura inicial do banco (antes era supabase/banco.sql)
+-- Aplicada pelo Supabase CLI (veja supabase/README.md). Pode rodar de novo sem perder dados, inclusive num banco
+-- criado à mão com o antigo banco.sql. Mudanças novas no banco vão em migrações novas, nunca aqui.
 --
 -- Como funciona:
 --   docs     guarda tudo (fichas, eventos, homenagens...), um registro por linha: col = tipo, data = conteúdo
@@ -177,7 +178,17 @@ do $$ begin
   alter publication supabase_realtime add table public.docs;
 exception when duplicate_object then null; end $$;
 
+-- ---------- configuração inicial da casa ----------
+-- os nomes dos campos são os que o front lê (ConfiguracaoDaCasa em src/dados/tipos.ts)
 insert into public.docs (col, id, data) values ('config', 'casa',
-  jsonb_build_object('nome','Terreiro Ogum e Iemanjá','sacerdote','','valor',50,'venc',10,
-                     'inicio',to_char(now() at time zone 'America/Sao_Paulo','YYYY-MM'),'dias',30))
+  jsonb_build_object('nome','Terreiro Ogum e Iemanjá','dirigente','','mensalidade',50,'diaVencimento',10,
+                     'cobrarDesde',to_char(now() at time zone 'America/Sao_Paulo','YYYY-MM'),'diasSumido',30))
 on conflict do nothing;
+
+-- banco criado com a versão antiga deste arquivo: troca os nomes antigos pelos novos, sem perder o que já foi salvo
+update public.docs d set data = (d.data - array['sacerdote','valor','venc','inicio','dias']) || (
+    select coalesce(jsonb_object_agg(novo, d.data->antigo), '{}'::jsonb)
+      from (values ('sacerdote','dirigente'),('valor','mensalidade'),('venc','diaVencimento'),
+                   ('inicio','cobrarDesde'),('dias','diasSumido')) as t(antigo, novo)
+     where d.data ? antigo and not d.data ? novo)
+ where d.col = 'config' and d.id = 'casa' and d.data ?| array['sacerdote','valor','venc','inicio','dias'];
